@@ -1,0 +1,77 @@
+{
+  "common": {
+    "appNameFirst": "স্কয়ার",
+    "appNameSecond": "প্লাস",
+    "appName": "স্কয়ার প্লাস",
+    "tagline": "আইপিটিভি স্ট্রিমার ও হাব",
+    "search": "চ্যানেল বা ক্যাটাগরি খুঁজুন...",
+    "all": "সবগুলো",
+    "cancel": "বাতিল",
+    "save": "সেভ করুন",
+    "delete": "ডিলিট",
+    "loading": "লোড হচ্ছে..."
+  },
+  "nav": {
+    "home": "হোম",
+    "liveTv": "লাইভ টিভি",
+    "playlists": "প্লেলিস্ট",
+    "favorites": "ফেভারিট",
+    "settings": "সেটিংস"
+  },
+  "drawer": {
+    "streamsReady": "{{count}} টি চ্যানেল প্রস্তুত",
+    "noActiveStream": "কোনো চ্যানেল নেই",
+    "activeSource": "সক্রিয় প্লেলিস্ট সোর্স",
+    "newM3u": "নতুন M3U",
+    "noPlaylistSelected": "কোনো প্লেলিস্ট যুক্ত নেই",
+    "importPrompt": "লাইভ টিভি দেখতে নতুন M3U যোগ করুন",
+    "resumeWatching": "পুনরায় দেখুন",
+    "lastPlayed": "সর্বশেষ দেখা চ্যানেল",
+    "bufferMode": "স্ট্রিম বাফার ইঞ্জিন",
+    "modeFast": "ফাস্ট",
+    "modeBalanced": "ব্যালেন্সড",
+    "modeStable": "স্টেবল",
+    "quickTools": "আইপিটিভি কুইক টুলস",
+    "globalSearch": "গ্লোবাল চ্যানেল সার্চ",
+    "globalSearchSub": "সব ক্যাটাগরি থেকে খুঁজুন",
+    "clearHistory": "হিস্ট্রি মুছে ফেলুন",
+    "clearHistorySub": "{{count}} টি চ্যানেল সম্প্রতি দেখা হয়েছে",
+    "historyCleared": "হিস্ট্রি মুছে ফেলা হয়েছে!",
+    "shareApp": "অ্যাপটি শেয়ার করুন",
+    "shareAppSub": "বন্ধুদের আমন্ত্রণ জানান",
+    "language": "ভাষা",
+    "darkMode": "ডার্ক",
+    "lightMode": "লাইট",
+    "developerRole": "ডেভেলপার",
+    "developerName": "জাহিদুল ইসলাম জিহাদ"
+  },
+  "home": {
+    "welcome": "স্কয়ার প্লাসে স্বাগতম",
+    "activePlaylist": "সক্রিয় প্লেলিস্ট",
+    "channelsCount": "{{count}} টি চ্যানেল রয়েছে",
+    "continueWatching": "সম্প্রতি দেখা হয়েছে",
+    "featuredChannels": "জনপ্রিয় লাইভ টিভি",
+    "categories": "ক্যাটাগরি সমূহ",
+    "noPlaylistTitle": "কোনো প্লেলিস্ট পাওয়া যায়নি",
+    "noPlaylistSub": "লাইভ টিভি দেখতে আপনার M3U লিংক অথবা ফাইল ইমপোর্ট করুন।",
+    "addFirstPlaylist": "প্রথম প্লেলিস্ট যোগ করুন"
+  },
+  "playlist": {
+    "addTitle": "নতুন প্লেলিস্ট যোগ করুন",
+    "playlistName": "প্লেলিস্টের নাম (যেমন: My Sports TV)",
+    "playlistUrl": "M3U / M3U8 লিংক দিন",
+    "importUrl": "লিংক থেকে ইমপোর্ট করুন",
+    "pickFile": "ফোন থেকে .m3u ফাইল সিলেক্ট করুন",
+    "refresh": "রিফ্রেশ করুন",
+    "setActive": "ডিফল্ট হিসেবে সেট করুন"
+  },
+  "settings": {
+    "appearance": "থিম ও কালার",
+    "darkMode": "ডার্ক মোড",
+    "language": "ভাষা (Language)",
+    "selectLanguage": "অ্যাপের ভাষা পরিবর্তন করুন",
+    "playerSettings": "প্লেয়ার কনফিগারেশন",
+    "clearCache": "ক্যাশ ক্লিয়ার করুন",
+    "about": "স্কয়ার প্লাস সম্পর্কে"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "common": {
+    "appNameFirst": "Square",
+    "appNameSecond": "Plus",
+    "appName": "Square Plus",
+    "tagline": "IPTV Streamer & Hub",
+    "search": "Search channels, categories...",
+    "all": "All",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "loading": "Loading..."
+  },
+  "nav": {
+    "home": "Home",
+    "liveTv": "Live TV",
+    "playlists": "Playlists",
+    "favorites": "Favorites",
+    "settings": "Settings"
+  },
+  "drawer": {
+    "streamsReady": "{{count}} Streams Ready",
+    "noActiveStream": "No Active Stream",
+    "activeSource": "Active Playlist Source",
+    "newM3u": "Add M3U",
+    "noPlaylistSelected": "No Playlist Connected",
+    "importPrompt": "Tap Add M3U to load live channels",
+    "resumeWatching": "Instant Resume",
+    "lastPlayed": "Last watched channel",
+    "bufferMode": "Stream Buffer Engine",
+    "modeFast": "Fast",
+    "modeBalanced": "Balanced",
+    "modeStable": "Stable",
+    "quickTools": "IPTV Quick Tools",
+    "globalSearch": "Global Channel Finder",
+    "globalSearchSub": "Search across all groups",
+    "clearHistory": "Clear Watch History",
+    "clearHistorySub": "{{count}} recent channels saved",
+    "historyCleared": "Watch history cleared!",
+    "shareApp": "Share Square Plus",
+    "shareAppSub": "Invite friends to stream",
+    "language": "Language",
+    "darkMode": "Dark",
+    "lightMode": "Light",
+    "developerRole": "Crafted by Developer",
+    "developerName": "Jahidul Islam Jihad"
+  },
+  "home": {
+    "welcome": "Welcome to Square Plus",
+    "activePlaylist": "Active Playlist",
+    "channelsCount": "{{count}} Channels Available",
+    "continueWatching": "Continue Watching",
+    "featuredChannels": "Featured Live TV",
+    "categories": "Categories",
+    "noPlaylistTitle": "No IPTV Playlist Found",
+    "noPlaylistSub": "Import an M3U URL or local file to start streaming live TV channels.",
+    "addFirstPlaylist": "Add Your First Playlist"
+  },
+  "playlist": {
+    "addTitle": "Add IPTV Playlist",
+    "playlistName": "Playlist Name (e.g. My Sports TV)",
+    "playlistUrl": "M3U / M3U8 URL",
+    "importUrl": "Import from URL",
+    "pickFile": "Pick Local .m3u / .m3u8 File",
+    "refresh": "Refresh Playlist",
+    "setActive": "Set as Active"
+  },
+  "settings": {
+    "appearance": "Appearance",
+    "darkMode": "Dark Mode",
+    "language": "Language",
+    "selectLanguage": "Select App Language",
+    "playerSettings": "Player & Buffer",
+    "clearCache": "Clear App Cache",
+    "about": "About Square Plus"
+  }
+}
